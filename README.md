@@ -1,10 +1,11 @@
+
 <div align="center">
 
-# 💜 ¡Hola! Soy Emily Delgadillo
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:090510,45:6A0DAD,100:00DCC8&text=Emily%20Delgadillo&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=fadeIn" width="100%" alt="Emily Delgadillo" />
 
-### Ingeniera de Sistemas | Desarrolladora de Software
+### 💜 Ingeniera de Sistemas | Desarrolladora de Software
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Bienvenida+a+mi+perfil+de+GitHub;Desarrollo+de+Software;Aprendiendo+y+creciendo+cada+dia" alt="Texto animado" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Bienvenido+a+mi+perfil+de+GitHub;Desarrollo+de+Software;Creando+soluciones+tecnol%C3%B3gicas;Aprendiendo+y+creciendo+cada+d%C3%ADa" alt="Texto animado" />
 
 </div>
 
@@ -29,7 +30,7 @@ Me gusta crear soluciones tecnológicas, aprender nuevas herramientas y desarrol
 
 </td>
 <td width="30%" align="center" valign="middle">
-<img src="https://media.giphy.com/media/fAnzw6YK33jMwzp5wp/giphy.gif" width="160" alt="Animación de Python" />
+<img src="https://media.giphy.com/media/fAnzw6YK33jMwzp5wp/giphy.gif" width="150" alt="Animación de Python" />
 </td>
 </tr>
 </table>
@@ -41,17 +42,21 @@ Me gusta crear soluciones tecnológicas, aprender nuevas herramientas y desarrol
 
 <div align="center">
 
-### Lenguajes de programación
+### 💻 Lenguajes de programación
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css" alt="Lenguajes de programación" />
+<img src="https://skillicons.dev/icons?i=python,java,js" alt="Python, Java y JavaScript" />
 
-### Desarrollo y bases de datos
+### 🌐 Desarrollo web
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,prisma" alt="Desarrollo y bases de datos" />
+<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" alt="HTML, CSS, Node.js y Express" />
 
-### Herramientas
+### 🗄️ Bases de datos
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Herramientas" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL y MySQL" />
+
+### ⚙️ Herramientas
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, Visual Studio Code, Postman y Figma" />
 
 </div>
 
@@ -83,15 +88,14 @@ Proyecto relacionado con el cálculo y control de salarios.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Juanis6764&show_icons=true&hide_border=true&bg_color=090510&title_color=C77DFF&icon_color=00DCC8&text_color=FFFFFF" alt="Estadísticas de GitHub" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juanis6764&layout=compact&hide_border=true&bg_color=090510&title_color=C77DFF&text_color=FFFFFF" alt="Lenguajes más utilizados" />
+<img src="./profile/stats.svg" width="49%" alt="Estadísticas de GitHub" />
+<img src="./profile/top-langs.svg" width="49%" alt="Lenguajes más utilizados" />
 
 </div>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Juanis6764&bg_color=090510&color=C77DFF&line=00DCC8&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de actividad de GitHub" />
+<img src="https://streak-stats.demolab.com?user=Juanis6764&theme=dark&background=090510&ring=C77DFF&fire=00DCC8&currStreakLabel=00DCC8&sideLabels=C77DFF&dates=FFFFFF&hide_border=true" width="85%" alt="Racha de contribuciones" />
 
 </div>
 
@@ -101,7 +105,7 @@ Proyecto relacionado con el cálculo y control de salarios.
 
 <div align="center">
 
-<img width="95%" src="https://raw.githubusercontent.com/Juanis6764/Juanis6764/output/github-contribution-grid-snake.svg" alt="Animación de contribuciones de GitHub" />
+<img src="https://raw.githubusercontent.com/Juanis6764/Juanis6764/output/github-contribution-grid-snake.svg" width="100%" alt="Serpiente de contribuciones de GitHub" />
 
 </div>
 
@@ -133,6 +137,6 @@ Proyecto relacionado con el cálculo y control de salarios.
 
 *Transformando ideas en soluciones tecnológicas.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090510,50:6A0DAD,100:00DCC8&height=100&section=footer" width="100%" alt="Decoración de pie de página" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090510,50:6A0DAD,100:00DCC8&height=120&section=footer" width="100%" alt="Pie de página" />
 
 </div>
