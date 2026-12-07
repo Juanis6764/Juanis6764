@@ -1,10 +1,10 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# 💜 ¡Hola! Soy Juanita Delgadillo
+# 💜 ¡Hola! Soy Emily Delgadillo
 
 ### Ingeniera de Sistemas | Desarrolladora de Software
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+de+GitHub;Desarrollo+de+Software;Aprendiendo+y+creciendo+cada+d%C3%ADa](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=C77DFF\&center=true\&vCenter=true\&width=600\&lines=Bienvenido+a+mi+perfil+de+GitHub;Desarrollo+de+Software;Aprendiendo+y+creciendo+cada+d%C3%ADa)" alt="Texto animado" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Bienvenido+a+mi+perfil+de+GitHub;Desarrollo+de+Software%C3%ADa](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=C77DFF\&center=true\&vCenter=true\&width=600\&lines=Bienvenido+a+mi+perfil+de+GitHub;Desarrollo+de+Software;Aprendiendo+y+creciendo+cada+d%C3%ADa)" alt="Texto animado" />
 
 \<img src="[https://media.giphy.com/media/fAnzw6YK33jMwzp5wp/giphy.gif](https://media.giphy.com/media/fAnzw6YK33jMwzp5wp/giphy.gif)" width="180" alt="Animación de Python" />
 
@@ -14,7 +14,7 @@
 
 ## 👩‍💻 Sobre mí
 
-¡Hola! Soy Juanita, Ingeniera de Sistemas, apasionada por la tecnología y el desarrollo de software.
+¡Hola! Soy Emily, Ingeniera de Sistemas, apasionada por la tecnología y el desarrollo de software.
 
 Me gusta crear soluciones tecnológicas, aprender nuevas herramientas y desarrollar proyectos que ayuden a resolver problemas reales.
 
@@ -118,4 +118,3 @@ Proyecto relacionado con el cálculo y control de salarios.
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090510,50:6A0DAD,100:00DCC8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090510,50:6A0DAD,100:00DCC8\&height=100\&section=footer)" width="100%" alt="Decoración de pie de página" />
 
-\</div>
