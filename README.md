@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090510,40:6A00F5,75:00DCC8,100:090510&height=220&section=header&text=JUANITA%20DELGADILLO&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INGENIERA%20DE%20SISTEMAS&descSize=18&descAlignY=58&descColor=48F5E5" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090510,40:6A00F5,75:00DCC8,100:090510&height=220&section=header&text=EMILY%20DELGADILLO&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INGENIERA%20DE%20SISTEMAS&descSize=18&descAlignY=58&descColor=48F5E5" width="100%"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Hola%2C+soy+Juanita+%F0%9F%91%8B;Ingeniera+de+Sistemas+%F0%9F%92%BB;Desarrolladora+de+Software;Siempre+aprendiendo+algo+nuevo+%E2%9C%A8" />
 
@@ -17,7 +17,7 @@
 
 ## 💜 Sobre mí
 
-¡Hola! Soy **Juanita**, Ingeniera de Sistemas de Bolivia 🇧🇴.
+¡Hola! Soy **Emily :)**, Ingeniera de Sistemas.
 
 - 🎓 Formación en Ingeniería de Sistemas.
 - 💻 Interesada en el desarrollo de software y aplicaciones web.
