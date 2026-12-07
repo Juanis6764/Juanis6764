@@ -70,32 +70,6 @@ Proyecto relacionado con el cálculo y control de salarios.
 
 🔗 [Ver repositorio](https://github.com/Juanis6764/tropical-salarios)
 
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img src="./profile/stats.svg" width="49%" alt="Estadísticas de GitHub" />
-<img src="./profile/top-langs.svg" width="49%" alt="Lenguajes más utilizados" />
-
-</div>
-
----
-
-## 🐍 Contribuciones
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juanis6764/Juanis6764/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juanis6764/Juanis6764/output/github-contribution-grid-snake.svg" />
-  <img alt="Animación de contribuciones de GitHub" src="https://raw.githubusercontent.com/Juanis6764/Juanis6764/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</div>
-
----
 
 ## 🌐 Conectemos
 
