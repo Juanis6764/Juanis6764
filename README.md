@@ -7,7 +7,7 @@
   Ingeniera de Sistemas apasionada por el desarrollo de software,
   las aplicaciones web y la creación de soluciones tecnológicas.
 </p>
-
+ 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Juanis6764&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
