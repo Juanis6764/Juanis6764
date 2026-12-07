@@ -34,7 +34,7 @@ Me interesa crear soluciones tecnológicas, aprender nuevas herramientas y desar
 
 ### Desarrollo y frameworks
 
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,express" alt="HTML, CSS, Node.js y Express" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,bootstrap,tailwind" alt="HTML, CSS, React, Node.js, Bootstrap y Tailwind CSS" />
 
 ### Bases de datos y ORM
 
